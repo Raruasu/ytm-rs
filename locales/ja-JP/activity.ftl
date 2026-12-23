@@ -33,6 +33,10 @@ status-export-repeated-page = YouTube Music からこのプレイリストの同
 status-deleted = 「{ $title }」を削除しました
 status-playlist-loading = プレイリストを読み込み中です。少し待ってからもう一度お試しください。
 status-playlist-reload = YouTube Music からこれらの曲のプレイリスト内の位置を取得できませんでした。プレイリストを更新してもう一度お試しください。
+status-song-sound-forgotten =
+    { $count ->
+       *[other] { $count } 曲の個別の音設定を忘れました
+    }
 status-queue-changed = 再生キューが変わったため、元に戻せません
 status-video-unavailable = この動画は表示できません
 status-upload-deleted = アップロードから削除しました
