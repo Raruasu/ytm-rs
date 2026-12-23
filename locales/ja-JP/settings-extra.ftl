@@ -5,7 +5,7 @@ extra-channel-release-desc = 安定版は日常利用向けです。Nightly ビ�
 extra-theme-accessible-name = テーマ：{ $name }
 extra-built-in = 組み込み
 extra-theme-author = 作者：{ $name }
-extra-theme-source = 出典：{ $source }
+extra-theme-source = 取得元：{ $source }
 extra-system-shortcuts = グローバルショートカット
 extra-system-shortcuts-desc = ほかのアプリの使用中や、最小化・通知領域への格納中も使えます。
 extra-shortcut-failed = ショートカットを保存できませんでした
@@ -25,6 +25,7 @@ extra-shortcuts-focused = このウィンドウがアクティブなときのみ
 extra-shortcuts-focused-desc = 別のアプリがアクティブな場合、キー入力はそのアプリに送られます。ウィンドウの表示・非表示を切り替えるショートカットは引き続き使えます。
 themes-installed = インストール済み
 themes-remove = 削除
+themes-update-available = 更新があります
 themes-import = テーマファイルをインポート
 themes-top = コミュニティの人気テーマ
 themes-browse = すべてのテーマを見る
@@ -37,6 +38,16 @@ themes-by-and-downloads = 作者：{ $name } · { $downloads }
 themes-link-install = このテーマをインストール
 themes-applied = テーマ「{ $name }」を適用しました
 themes-installed-toast = 「{ $name }」をインストールしました
+themes-updated = { $name } は最新です
+themes-updated-several =
+    { $count ->
+       *[other] { $count } 件のテーマは最新です
+    }
+themes-update-failed = { $name } を更新できませんでした。{ $reason }
+themes-update-failed-several =
+    { $count ->
+       *[other] { $count } 件のテーマを更新できませんでした。{ $reason }
+    }
 themes-removed = 「{ $name }」を削除しました
 themes-remove-failed = 「{ $name }」を削除できませんでした
 themes-already-included = 「{ $name }」はすでに含まれています
