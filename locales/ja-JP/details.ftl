@@ -20,12 +20,14 @@ backend-offline = YouTube Music に接続できません。ダウンロードし
 backend-offline-in-downloads = YouTube Music に接続できません。ダウンロードした曲は再生できます。
 backend-offline-proxy = プロキシ経由で YouTube Music に接続できません（設定 › ネットワーク › プロキシ）。ダウンロードした曲は再生できます。
 backend-unreachable = YouTube Music に接続できません
-backend-stream-refused = YouTube がこの曲の利用可能なストリームをすべて拒否しました。しばらくしてからもう一度お試しください
+backend-stream-refused = 最近、YouTube がこの曲の利用可能なストリームをすべて拒否しています。しばらくしてからもう一度お試しください
 backend-tool-downloading = { $name } をまだダウンロードしています。しばらくしてからもう一度お試しください
 backend-tool-failed = { $name } をダウンロードできませんでした
 backend-proxy-region = プロキシの接続先地域では YouTube Music を利用できません。別のプロキシまたはサーバーをお試しください（設定 › ネットワーク）
 backend-region = 接続元の国では YouTube Music を利用できません
 backend-bot-check = Google が接続元にボットではないことの確認を求めているため、現在 YouTube Music からアプリへの応答がありません。時間をおくか、別のネットワークでお試しください
+backend-connection-refused = YouTube がこの接続を拒否しています。VPN を使用している場合は、オフにしてみてください。
+backend-connection-refused-signed-out = YouTube がこの接続を拒否しています。VPN を使用している場合は、オフにしてみてください。ログインすると改善する場合もあります。
 backend-signed-out = YouTube Music からログアウトされました。もう一度ログインしてください
 # { $status } is an HTTP status code, like 500; { $message } is what YouTube Music said, as it said it.
 backend-http-status = YouTube Music が HTTP { $status } を返しました
