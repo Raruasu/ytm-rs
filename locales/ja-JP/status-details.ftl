@@ -20,6 +20,7 @@ status-removed-playlists =
         [one] プレイリストから削除しました
        *[other] { $count } 件のプレイリストから削除しました
     }
+status-saved-to = 「{ $playlist }」に保存しました
 status-playlist-updated = プレイリストを更新しました
 status-playlists-updated = プレイリストを更新しました
 status-picture-unreadable = 画像を読み込めませんでした。JPEG、PNG、WebP のいずれかをお試しください。
@@ -31,8 +32,8 @@ status-library-removed = ライブラリから削除しました
 status-speed-dial-pinned = 「もう一度聴く」にピン留めしました
 status-speed-dial-unpinned = 「もう一度聴く」のピン留めを解除しました
 status-hidden-from-sidebar = サイドバーから非表示にしました。再表示するには「ライブラリ › プレイリスト」の該当プレイリストのメニューを使用してください。
-status-unsubscribed = 登録を解除しました
-status-subscribe-failed = 登録できませんでした
+status-unsubscribed = チャンネル登録を解除しました
+status-subscribe-failed = チャンネル登録できませんでした
 status-unsubscribe-failed = 登録を解除できませんでした
 status-like-success = { $count } 曲に高評価を付けました
 status-like-refused = YouTube Music が変更を受け付けませんでした。しばらくしてからもう一度お試しください。
