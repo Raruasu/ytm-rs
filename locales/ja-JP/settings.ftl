@@ -156,8 +156,8 @@ settings-normalization-quiet-desc = 曲ごとの音量を低めにそろえま�
 # After the level's description, while a song plays: what normalization does to it. { $db } is a number of decibels, such as 3.2.
 settings-normalization-song-no-figure = この曲：YouTube からラウドネス値を取得できないため、元の音量で再生します。
 settings-normalization-song-level = この曲：音量調整は不要です。
-settings-normalization-song-up = この曲：{ $db } dB 増幅
-settings-normalization-song-down = この曲：{ $db } dB 減衰
+settings-normalization-song-up = この曲：{ $db } dB 増幅します。
+settings-normalization-song-down = この曲：{ $db } dB 減衰します。
 settings-headphone-crossfeed = ヘッドホンのクロスフィード
 settings-headphone-crossfeed-desc = 正面のスピーカーで聴くときのように、左右それぞれに反対側の低音を少し混ぜます。片側に音が大きく偏った曲をヘッドホンで聴きやすくします。
 settings-mono-audio = モノラル音声
@@ -193,7 +193,7 @@ settings-0-db = 0 dB
 ## Speed and effects
 
 settings-playback-speed = 再生速度とエフェクト
-settings-playback-speed-desc = 再生速度や音程を変更したり、リバーブをかけたりできます。プレーヤーバーのボタンからも操作できます。歌詞は引き続き同期されます。Aeri を起動するたびに初期状態に戻ります。
+settings-playback-speed-desc = 再生速度や音程を変更したり、リバーブをかけたりできます。プレーヤーバーのボタンからも操作できます。歌詞は引き続き同期されます。Aeri を起動するたびに初期状態に戻ります（曲ごとに記憶した設定を除く）。
 settings-speed = 速度
 settings-keep-pitch = 音程を維持
 settings-keep-pitch-desc = 音程を維持したまま再生速度を変更します。オフにすると、レコードのように再生速度に応じて音程も変わります。
@@ -206,11 +206,19 @@ settings-reverb-room = 部屋
 settings-reverb-hall = ホール
 settings-reverb-big-hall = 大きなホール
 settings-playback-speed-jam-note = 「一緒に聴く」セッション中は通常の再生速度に戻り、全員が同じ曲を聴けるようにします。
+settings-remembered-songs = 記憶した曲
+settings-remembered-eq = イコライザー：{ $preset }
+settings-remembered-forget = 忘れる
+settings-remembered-forget-all = すべて忘れる
+settings-remembered-count =
+    { $count ->
+       *[other] { $count } 曲
+    }
 
 ## Sources: audio sources the listener adds themselves, asked for a song before YouTube Music. Aeri comes with none.
 
-settings-sources = 音源の取得元
-settings-sources-empty = 独自の音源の取得元を追加すると、そこで利用できる曲を再生できます。Aeri 自体は音源の取得元を提供していません。
+settings-sources = 取得元
+settings-sources-empty = 独自の取得元を追加すると、そこで利用できる曲を再生できます。Aeri 自体は取得元を提供していません。
 settings-sources-note = YouTube Music よりも先に、上から順に取得元を確認します。変更は次の曲から適用されます。
 settings-sources-downloads = 追加した取得元からダウンロード
 settings-sources-downloads-desc = 追加した取得元で利用できる曲は、そこからダウンロードします。ダウンロード形式が MP3 の場合を除き、元のファイル形式のまま保存します。ロスレス音源はファイルサイズが10倍以上になることがあり、自動ダウンロードにも適用されます。
@@ -221,14 +229,14 @@ settings-source-kept-note-system = アドレスはシステムのキーリング
 # { $name }: what the source calls itself. { $host }: the host name in its address.
 settings-source-added = { $name }（{ $host }）を追加しました。
 # Under the source address, when it can't be added.
-settings-source-bad-address = 音源の取得元として有効なアドレスではありません。
+settings-source-bad-address = 取得元として有効なアドレスではありません。
 settings-source-insecure = https:// のアドレスを使用してください。暗号化されていない http:// は、このパソコンまたは自宅のネットワークでのみ利用できます。
 settings-source-unreachable = 指定したアドレスに接続できませんでした。サービスが停止しているか、ネットワークまたはインターネット接続事業者によってブロックされている可能性があります。
-settings-source-not-a-source = 指定したアドレスから音源の取得元として有効な応答がありませんでした。
+settings-source-not-a-source = 指定したアドレスから取得元として有効な応答がありませんでした。
 settings-source-no-search = この取得元は曲の検索に対応していないため、利用できません。
 settings-source-declined = この取得元は Aeri からのリクエストを受け付けていません。
 settings-source-already-added = この取得元はすでに追加されています。
-settings-source-save-failed = 音源の取得元を保存できませんでした：{ $error }
+settings-source-save-failed = 取得元を保存できませんでした：{ $error }
 settings-source-answered = この取得元は応答しました。
 
 ## Music videos
@@ -237,7 +245,7 @@ settings-music-videos = ミュージックビデオ
 settings-songs-not-videos = ミュージックビデオより音源を優先
 settings-songs-not-videos-desc = YouTube Music にアルバム音源がある場合、公式ミュージックビデオの代わりにその音源を再生します。動画独自のイントロや寸劇、編集は含まれません。曲一覧の表示内容は変わりません。
 settings-show-music-videos = ミュージックビデオを表示
-settings-show-music-videos-desc = ミュージックビデオを映像と動画の音声で再生します。歌詞は表示されません。この設定をオフにして音源を優先すると、曲の再生中の画面にある「曲 / 動画」の切り替えが非表示になります。ミュージックビデオには引き続き表示されます。
+settings-show-music-videos-desc = ミュージックビデオを映像と動画の音声で再生します。歌詞は表示されません。オフで、かつ音源を優先する設定のときは、曲の再生中画面に「曲 / 動画」の切り替えが表示されません。ミュージックビデオには引き続き表示されます。
 settings-video-quality = 動画の画質
 settings-video-quality-desc = 指定した画質か、それ以下で最も近い画質を使います。1080p は 720p の約 3 倍の処理が必要なため、性能の低い PC では再生が追いつかないことがあります。
 settings-ambient-light = アンビエント ライト
@@ -262,10 +270,13 @@ settings-roman-only-desc = 各歌詞の行をローマ字表記に置き換え�
 settings-translation = 翻訳
 settings-translation-desc = 歌詞に付属する翻訳を優先します。それ以外は Unison で翻訳し、利用できない場合は Google を使います。
 settings-translate-into = 翻訳先の言語
+settings-translate-fallback = 予備の翻訳言語
+settings-translate-fallback-desc = 歌詞がすでに主な翻訳言語で書かれているときに使用します。
+settings-translate-fallback-none = なし
 settings-skip-translation = 翻訳しない言語
 settings-skip-translation-desc = 配信元がこれらの言語と判定した歌詞は翻訳せず、原文を表示します。ローマ字表記は引き続き利用できます。
 settings-lyrics-look = 歌詞のスタイル
-settings-lyrics-look-desc = アプリ全体のテーマを変えずに、歌詞だけ別のテーマ（Spicy など）のスタイルで表示します。
+settings-lyrics-look-desc = アプリ全体のテーマを変えずに、歌詞だけ別のテーマのスタイルで表示します。
 settings-text-size = 文字サイズ
 settings-text-size-desc = テーマで指定されたサイズを基準に、歌詞を大きくしたり小さくしたりします。
 settings-larger = 大きく
@@ -324,6 +335,8 @@ settings-accent-coloured-controls = コントロールにアクセントカラ�
 settings-accent-coloured-controls-desc = 再生ボタンと音量スライダーを、シークバーと同じアクセントカラーで表示します。
 settings-always-show-seek-knob = シークバーのつまみを常に表示
 settings-always-show-seek-knob-desc = シークバーにつまみがあるテーマで、ポインターを合わせていなくてもつまみを表示します。
+settings-quality-badge = 曲名の横に音質を表示
+settings-quality-badge-desc = 再生中画面のヘッダーではなく、曲名の横に音質バッジを表示します。
 settings-centered-search-bar = 検索バーを中央に配置
 settings-centered-search-bar-desc = 検索ボックスをナビゲーションボタンの横ではなく、上部バーの中央に配置します。
 settings-artist-column = 曲一覧にアーティスト列を表示
@@ -360,6 +373,7 @@ settings-dim-bright-covers-desc = アルバムカバーが明るい場合は背�
 settings-font = フォント
 settings-font-desc = アプリ全体と歌詞に適用します。使用する言語に合ったフォントなど、パソコンにインストールされているフォントを選べます。
 settings-themes = テーマ
+settings-themes-included-note = どのテーマも背景、歌詞、カバー、プレーヤーバーなどアプリ全体の見た目を変えます。上記の設定はすべてのテーマで使えます。Aeri にはこの2つが含まれており、下からさらにインストールできます。
 settings-zoom = 拡大率
 settings-zoom-desc = 全体を拡大・縮小します。Ctrl + プラス、Ctrl + マイナスでも操作できます。Ctrl + 0 で 100% に戻ります。
 settings-window-material-desc = テーマの背景を Windows 11 のマテリアルに置き換えます。
@@ -382,6 +396,8 @@ settings-mini-autohide = 操作ボタンを自動で隠す
 settings-mini-swipe = スワイプで画面の隅へ移動
 settings-mini-swipe-desc = ミニプレーヤーの上でタッチパッドを2本指でスワイプすると、音量調整の代わりに画面の隅へ移動します。
 settings-mini-autohide-desc = 歌詞モードでは上部バーと操作ボタンが隠れ、歌詞だけが表示されます。ミニプレーヤーにポインターを合わせると再表示されます。
+settings-mini-next-line = 次の歌詞の行を表示
+settings-mini-next-line-desc = 2行とも収まる場合は、現在の行の下に次の行を薄い色で表示します。
 settings-mini-translation = 歌詞の翻訳を表示
 settings-mini-translation-desc = 歌詞設定で翻訳がオンの場合、カード型では各行の下に翻訳を表示し、カプセル型では歌詞の代わりに翻訳を表示します。
 settings-mini-pill-extended = 歌詞モードでカプセルを広げたままにする
@@ -531,8 +547,8 @@ settings-download-liked = 高評価した曲をダウンロード
 settings-download-liked-desc = 高評価した曲をすぐにダウンロードします。この設定をオンにしたときやアプリの起動時には、未ダウンロードの高評価曲もダウンロードします。ログイン時のみ利用できます。1曲あたり約 4 MB です。
 settings-keep-downloaded-playlists = ダウンロード済みプレイリストを同期
 settings-keep-downloaded-playlists-desc = プレイリストをダウンロードすると「ダウンロードを維持」もオンになり、後から追加された曲も自動でダウンロードします。ログイン時のみ利用できます。
-settings-kept-cleanup = 同期対象から外れた曲を削除
-settings-kept-cleanup-desc = ダウンロードを維持するプレイリストから曲が削除されたとき、または高評価した曲の自動ダウンロードがオンの状態で高評価を取り消したときに、曲のファイルを削除します。手動でダウンロードした曲、ほかの同期対象プレイリストに含まれている曲、この設定をオンにする前にダウンロードした曲は残ります。
+settings-kept-cleanup = ダウンロード維持の対象から外れた曲を削除
+settings-kept-cleanup-desc = ダウンロードを維持するプレイリストから曲が削除されたとき、または高評価した曲の自動ダウンロードがオンの状態で高評価を取り消したときに、曲のファイルを削除します。手動でダウンロードした曲、ほかのダウンロード維持対象のプレイリストに含まれている曲、この設定をオンにする前にダウンロードした曲は残ります。
 settings-folder-per-list = アルバムやプレイリストごとにフォルダーを作成
 settings-folder-per-list-desc = アルバムやプレイリストのページやメニューからダウンロードすると、その名前のフォルダーに曲を保存します。ダウンロード済みの曲は移動しません。
 settings-folder-per-artist = アーティストごとにアルバムを整理
@@ -666,7 +682,7 @@ settings-f5-ctrl-r = F5 / Ctrl + R
 settings-zoom-in-out = 拡大 / 縮小
 settings-shortcut-zoom-reset = 拡大率を 100% に戻す
 settings-shortcut-leave = 全画面表示、再生中の画面、選択モードを終了
-settings-shortcut-undo = 直前の通知で元に戻せる操作を取り消す
+settings-shortcut-undo = 直前の通知の「元に戻す」を実行
 settings-shortcut-quit = アプリを終了（通知領域に格納がオンでも終了）
 settings-esc = Esc
 
@@ -710,7 +726,7 @@ settings-version-copied = バージョンをコピーしました
 settings-log-files = ログファイル
 settings-log-files-desc = バグ報告に添付できるログファイルです。今回の起動時の aeri.log と、前回の aeri.prev.log が含まれます。
 settings-about-lyrics-sources = Better Lyrics API: LRCLIB、QQ、KuGou、Better Lyrics TTML
-settings-about-themes-credit = Better Lyrics のテーマストアから移植。各カードに作者を記載しています。
+settings-about-themes-credit = コミュニティ制作で、多くは Better Lyrics のテーマストアから移植されています。各カードに作者を記載しています。
 settings-background = 背景
 settings-about-background-credit = Kawarp の移植版、MIT © Better Lyrics
 settings-fonts-and-icons = フォントとアイコン
